@@ -60,7 +60,7 @@ public class WelcomeDemo {
 
             // Data access
             final PlayerFactory playerFactory = new PlayerFactory();
-            final PlayerDataAccessObject playerDAO = new PlayerDataAccessObject("players.csv", playerFactory);
+            final PlayerDataAccessObject playerDAO = new PlayerDataAccessObject("UserDatabase.db");
             final CityDataAccessInterface cityData = new JSONCityDataAccessObject(
                     "src/main/resources/data/answer_cities.json",
                     "src/main/resources/data/guessable_cities.json");

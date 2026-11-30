@@ -2,6 +2,7 @@ package data_access;
 
 import entity.Player;
 import entity.PlayerFactory;
+import use_case.finish_round.FinishRoundDataAccessInterface;
 import use_case.make_new_player.NewPlayerDataAccessInterface;
 import use_case.check_stats.CheckStatsDataAccessInterface;
 
@@ -14,9 +15,10 @@ import java.util.Map;
 /**
  * DAO for player data implemented using a File to persist the data.
  */
-public class PlayerDataAccessObject implements NewPlayerDataAccessInterface {
+//public class PlayerDataAccessObject implements NewPlayerDataAccessInterface {
 //    private static final String HEADER = "username";
-public class PlayerDataAccessObject implements NewPlayerDataAccessInterface, CheckStatsDataAccessInterface {
+public class PlayerDataAccessObject implements NewPlayerDataAccessInterface, CheckStatsDataAccessInterface,
+        FinishRoundDataAccessInterface {
     private static final String HEADER = "username";
 
 //    private final File csvFile;
