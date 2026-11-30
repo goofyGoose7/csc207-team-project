@@ -3,6 +3,9 @@ package use_case.finish_round;
 import entity.Player;
 import entity.Round;
 
+/**
+ * The Input Data for the Finish Round use case
+ */
 public class FinishRoundInputData {
     private final String username;
     private final Round round;

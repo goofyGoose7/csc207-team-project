@@ -6,6 +6,9 @@ import entity.Player;
 import entity.Round;
 import entity.RoundStatus;
 
+/**
+ * The Finish Round Interactor
+ */
 public class FinishRoundInteractor implements FinishRoundInputBoundary{
     private final FinishRoundOutputBoundary presenter;
     private final FinishRoundDataAccessInterface dataAccess;

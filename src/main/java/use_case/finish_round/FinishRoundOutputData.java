@@ -1,5 +1,8 @@
 package use_case.finish_round;
 
+/**
+ * The Output Data for the Finish Round use case.
+ */
 public class FinishRoundOutputData {
     // username, points, current win streak,
     private final String username;
