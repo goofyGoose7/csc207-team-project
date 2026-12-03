@@ -8,8 +8,8 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 import use_case.start_round.StartRoundInputBoundary;
-import use_case.welcomeMenu.WelcomeInteractor;
-import use_case.welcomeMenu.WelcomeOutputBoundary;
+import use_case.welcome_menu.WelcomeInteractor;
+import use_case.welcome_menu.WelcomeOutputBoundary;
 
 class WelcomeInteractorTest {
 

@@ -2,7 +2,7 @@ package interface_adapter.welcomeMenu;
 
 import interface_adapter.ViewManagerModel;
 import interface_adapter.game.GameViewModel;
-import use_case.welcomeMenu.WelcomeOutputBoundary;
+import use_case.welcome_menu.WelcomeOutputBoundary;
 
 public class WelcomePresenter implements WelcomeOutputBoundary {
     //private final WelcomeOutputBoundary welcomePresenter;

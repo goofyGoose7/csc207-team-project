@@ -1,6 +1,6 @@
 package interface_adapter.welcomeMenu;
 
-import use_case.welcomeMenu.WelcomeInputBoundary;
+import use_case.welcome_menu.WelcomeInputBoundary;
 
 public class WelcomeController {
     /**

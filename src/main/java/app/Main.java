@@ -34,7 +34,7 @@ import use_case.check_stats.CheckStatsInteractor;
 import use_case.make_new_player.NewPlayerInteractor;
 import use_case.start_round.StartRoundInteractor;
 import use_case.submit_guess.SubmitGuessInteractor;
-import use_case.welcomeMenu.WelcomeInteractor;
+import use_case.welcome_menu.WelcomeInteractor;
 import view.CheckStatsView;
 import view.GameView;
 import view.NewPlayerView;

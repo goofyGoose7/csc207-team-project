@@ -1,8 +1,8 @@
-package use_case.welcomeMenu;
+package use_case.welcome_menu;
 
 import use_case.start_round.StartRoundInputBoundary;
 
-public class WelcomeInteractor implements use_case.welcomeMenu.WelcomeInputBoundary {
+public class WelcomeInteractor implements use_case.welcome_menu.WelcomeInputBoundary {
     //private final WelcomeDataAccessInterface welcomeDataAccessObject;
     private final WelcomeOutputBoundary welcomePresenter;
     private final StartRoundInputBoundary startRoundInteractor;
