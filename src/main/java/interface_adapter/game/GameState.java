@@ -1,6 +1,6 @@
 package interface_adapter.game;
 
-import entity.GuessResult;
+import use_case.submit_guess.GuessResult;
 
 import java.util.ArrayList;
 import java.util.List;

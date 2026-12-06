@@ -12,17 +12,20 @@ import entity.RoundStatus;
 public class FinishRoundInteractor implements FinishRoundInputBoundary{
     private final FinishRoundOutputBoundary presenter;
     private final FinishRoundDataAccessInterface dataAccess;
+    private final RoundDataAccessInterface roundAccess;
     private final NormalScoring scoring = new NormalScoring();
 
     public FinishRoundInteractor(FinishRoundDataAccessInterface dataAccess,
+                                 RoundDataAccessInterface roundAccess,
                                  FinishRoundOutputBoundary presenter) {
         this.dataAccess = dataAccess;
+        this.roundAccess = roundAccess;
         this.presenter = presenter;
     }
 
     @Override
     public void execute(FinishRoundInputData inputData) {
-        Round round = inputData.getRound();
+        Round round = roundAccess.getCurrentRound();
 
         if (round == null || !round.isOver()) {
             throw new IllegalArgumentException("Round must be finished");

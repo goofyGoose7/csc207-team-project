@@ -1,6 +1,5 @@
 package interface_adapter.game_flow;
 
-import entity.Round;
 import interface_adapter.ViewManagerModel;
 import interface_adapter.check_stats.CheckStatsController;
 import interface_adapter.finish_round.FinishRoundController;
@@ -38,8 +37,8 @@ public class GameFlowMediator implements GameMediator {
     }
 
     @Override
-    public void roundFinished(Round round, String correctCity) {
-        finishRoundController.execute(currentUsername(), round, correctCity);
+    public void roundFinished(String correctCity) {
+        finishRoundController.execute(currentUsername(), correctCity);
     }
 
     @Override

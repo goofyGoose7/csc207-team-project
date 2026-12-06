@@ -1,7 +1,5 @@
 package interface_adapter.game_flow;
 
-import entity.Round;
-
 /**
  * Mediator for the flow of the game.
  * Screens and presenters report what happened here instead of calling each other's controllers.
@@ -14,10 +12,9 @@ public interface GameMediator {
 
     /**
      * The current round was won or lost.
-     * @param round the finished round
      * @param correctCity the name of the city the player was guessing
      */
-    void roundFinished(Round round, String correctCity);
+    void roundFinished(String correctCity);
 
     /**
      * The player wants to see their stats.

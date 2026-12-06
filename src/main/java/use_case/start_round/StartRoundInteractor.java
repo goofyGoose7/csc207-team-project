@@ -28,9 +28,7 @@ public class StartRoundInteractor implements StartRoundInputBoundary {
 
         Round round = new Round(answerCity);
         dataAccess.saveRound(round);
-
         System.out.println(answerCity.getName());
-
         String imageURL = imageProvider.getImageURL(answerCity, round.getZoomStep());
         presenter.prepareSuccessView(new StartRoundOutputData(imageURL, round.attemptsRemaining()));
     }

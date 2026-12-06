@@ -1,7 +1,6 @@
 package use_case.submit_guess;
 
 import entity.City;
-import entity.GuessResult;
 import entity.GuessResultDirection;
 import entity.Round;
 import use_case.MapImageProvider;
@@ -108,8 +107,8 @@ public class SubmitGuessInteractor implements SubmitGuessInputBoundary {
 
     String correctCity = round.isOver() ? round.getTarget().getName() : "";
 
-    SubmitGuessOutputData outputData = new SubmitGuessOutputData(win, guessResults,
-      round.attemptsRemaining(), round.getZoomStep(), imageURL, correctCity, round);
+    SubmitGuessOutputData outputData = new SubmitGuessOutputData(win, guessResults, round.attemptsRemaining(),
+      round.getZoomStep(), imageURL, correctCity, round.isOver());
     presenter.prepareSuccessView(outputData);
   }
 }

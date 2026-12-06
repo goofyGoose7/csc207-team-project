@@ -18,7 +18,7 @@ import use_case.make_new_player.NewPlayerDataAccessInterface;
  * DAO for player data implemented using a SQLite database to persist the data.
  */
 public class PlayerDataAccessObject implements NewPlayerDataAccessInterface, CheckStatsDataAccessInterface,
-        FinishRoundDataAccessInterface {
+  FinishRoundDataAccessInterface {
 
   private final String databasePath;
   private final Map<String, Player> accounts = new HashMap<>();

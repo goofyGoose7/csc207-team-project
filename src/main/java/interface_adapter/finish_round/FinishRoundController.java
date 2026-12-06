@@ -1,7 +1,5 @@
 package interface_adapter.finish_round;
 
-import entity.Player;
-import entity.Round;
 import use_case.finish_round.FinishRoundInputBoundary;
 import use_case.finish_round.FinishRoundInputData;
 
@@ -15,8 +13,8 @@ public class FinishRoundController {
         this.finishRoundUseCaseInteractor = finishRoundUseCaseInteractor;
     }
 
-    public void execute(String username, Round round, String correctAnswer){
-        final FinishRoundInputData finishRoundInputData = new FinishRoundInputData(username, round, correctAnswer);
+    public void execute(String username, String correctAnswer){
+        final FinishRoundInputData finishRoundInputData = new FinishRoundInputData(username, correctAnswer);
         finishRoundUseCaseInteractor.execute(finishRoundInputData);
     }
 }
