@@ -51,7 +51,7 @@ public class SubmitGuessPresenter implements SubmitGuessOutputBoundary {
     gameViewModel.firePropertyChanged();
 
     if (outputData.isRoundOver()) {
-      mediator.roundFinished(outputData.getRound(), outputData.getCorrectCityName());
+      mediator.roundFinished(outputData.getCorrectCityName());
     }
   }
 }

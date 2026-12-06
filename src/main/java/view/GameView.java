@@ -30,7 +30,7 @@ import javax.swing.JTextField;
 import javax.swing.JToggleButton;
 import javax.swing.SwingConstants;
 
-import entity.GuessResult;
+import use_case.submit_guess.GuessResult;
 import entity.GuessResultDirection;
 import interface_adapter.game.GameState;
 import interface_adapter.game.GameViewModel;

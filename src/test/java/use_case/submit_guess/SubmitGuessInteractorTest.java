@@ -16,7 +16,6 @@ import org.junit.jupiter.api.Test;
 
 import entity.AnswerCity;
 import entity.City;
-import entity.GuessResult;
 import entity.Round;
 import entity.RoundStatus;
 import use_case.MapImageProvider;

@@ -1,4 +1,6 @@
-package entity;
+package use_case.submit_guess;
+
+import entity.GuessResultDirection;
 
 /**
  * Store the guess result to add the functionality of viewing previous guesses

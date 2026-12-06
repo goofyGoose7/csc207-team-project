@@ -34,6 +34,19 @@ class FinishRoundInteractorTest {
         }
     }
 
+    private static class FakeRoundAccess implements RoundDataAccessInterface {
+        private final Round round;
+
+        FakeRoundAccess(Round round) {
+            this.round = round;
+        }
+
+        @Override
+        public Round getCurrentRound() {
+            return round;
+        }
+    }
+
     private static class RecordingPresenter implements FinishRoundOutputBoundary {
         FinishRoundOutputData success;
         int successCount;
@@ -51,16 +64,16 @@ class FinishRoundInteractorTest {
         FakeDataAccess dataAccess = new FakeDataAccess(player);
         RecordingPresenter presenter = new RecordingPresenter();
         Round round = new Round(
-                new AnswerCity("New York", "Statue of Liberty", 40.71, -74.0));
+          new AnswerCity("New York", "Statue of Liberty", 40.71, -74.0));
 
         // A correct guess ends the round as a win.
         round.addGuess(round.getTarget());
         round.endRound(true);
 
         FinishRoundInteractor interactor =
-                new FinishRoundInteractor(dataAccess, presenter);
+          new FinishRoundInteractor(dataAccess, new FakeRoundAccess(round), presenter);
 
-        interactor.execute(new FinishRoundInputData("ingrid", round, "New York"));
+        interactor.execute(new FinishRoundInputData("ingrid", "New York"));
 
         assertEquals(1, presenter.successCount);
         assertEquals("ingrid", presenter.success.getUsername());
@@ -79,16 +92,16 @@ class FinishRoundInteractorTest {
         dataAccess.saveFails = true;
         RecordingPresenter presenter = new RecordingPresenter();
         Round round = new Round(
-                new AnswerCity("New York", "Statue of Liberty", 40.71, -74.0));
+          new AnswerCity("New York", "Statue of Liberty", 40.71, -74.0));
 
         // incorrect guess
         round.addGuess(new City("Phoenix", 33.4484, -112.074));
         round.endRound(false);
 
         FinishRoundInteractor interactor =
-                new FinishRoundInteractor(dataAccess, presenter);
+          new FinishRoundInteractor(dataAccess, new FakeRoundAccess(round), presenter);
 
-        interactor.execute(new FinishRoundInputData("ingrid", round, "New York"));
+        interactor.execute(new FinishRoundInputData("ingrid", "New York"));
 
         assertEquals(1, presenter.successCount);
         assertFalse(presenter.success.isSaved());

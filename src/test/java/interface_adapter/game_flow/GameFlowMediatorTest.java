@@ -1,7 +1,6 @@
 package interface_adapter.game_flow;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertSame;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -9,8 +8,6 @@ import java.util.List;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import entity.AnswerCity;
-import entity.Round;
 import interface_adapter.ViewManagerModel;
 import interface_adapter.check_stats.CheckStatsController;
 import interface_adapter.check_stats.CheckStatsViewModel;
@@ -57,13 +54,10 @@ class GameFlowMediatorTest {
 
     @Test
     void roundFinishedRunsFinishRoundForTheCurrentPlayer() {
-        final Round round = new Round(new AnswerCity("Paris", "Eiffel Tower", 48.86, 2.29));
-
-        mediator.roundFinished(round, "Paris");
+        mediator.roundFinished("Paris");
 
         assertEquals(List.of("finish round"), calls);
         assertEquals("nikola", finishRoundInput.getUsername());
-        assertSame(round, finishRoundInput.getRound());
         assertEquals("Paris", finishRoundInput.getCorrectAnswer());
     }
 

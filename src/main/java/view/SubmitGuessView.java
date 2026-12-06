@@ -1,6 +1,6 @@
 package view;
 
-import entity.GuessResult;
+import use_case.submit_guess.GuessResult;
 import entity.GuessResultDirection;
 import interface_adapter.submit_guess.SubmitGuessController;
 import interface_adapter.submit_guess.SubmitGuessState;

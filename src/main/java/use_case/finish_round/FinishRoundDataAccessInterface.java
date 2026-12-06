@@ -1,6 +1,7 @@
 package use_case.finish_round;
 
 import entity.Player;
+import entity.Round;
 
 /**
  * DAO interface for the finish round use case
