@@ -190,7 +190,9 @@ ie city name, latitude, longitude, ...
 ie the current city, attempts, guesses made so far etc
 
 ### UML Class Diagram
-(add through PlantUML - shows the instance variables and methods)
+<img width="4096" height="1261" alt="ULM_Diagram" src="https://github.com/user-attachments/assets/7aa395ee-1c35-4af1-b8d2-6c083202dec9" />
+
+
 
 ---
 ## API Usage
