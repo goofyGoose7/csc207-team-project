@@ -184,15 +184,14 @@ Users are greeted with a home page where they click a button to start the game. 
 ## Entities
 ### Entity 1: Player
 ie username, points, current streak ...
-### Entity 2: Location
+### Entity 2: City
 ie city name, latitude, longitude, ...
 ### Entity 3: Round
 ie the current city, attempts, guesses made so far etc
 
+
 ### UML Class Diagram
 <img width="4096" height="1261" alt="ULM_Diagram" src="https://github.com/user-attachments/assets/7aa395ee-1c35-4af1-b8d2-6c083202dec9" />
-
-
 
 ---
 ## API Usage
